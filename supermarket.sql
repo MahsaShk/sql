@@ -176,7 +176,7 @@ b.age
 from sales_2015 as a
 inner join customer_20_60 as b
 on a.customer_id = b.customer_id
-order by customer_id;
+order by a.customer_id;
 
 
 /*SELF JOIN
